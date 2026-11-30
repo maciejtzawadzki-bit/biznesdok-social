@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "zgoda-na-powolanie-do-zarzadu",
   "link": "https://biznesdok.pl/dokument/zgoda-na-powolanie-do-zarzadu",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/zgoda-na-powolanie-do-zarzadu"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-11-30T07:45:09.352Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4041670595099908644",
+  "mediaId": "18113792330258837"
 }

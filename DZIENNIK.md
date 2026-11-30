@@ -132,3 +132,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-11-27 08:44 · story · 2026-11-27-story-zgoda-na-wykorzystanie-wizerunku · https://www.instagram.com/stories/biznesdok.pl/4039496193708887152
 - 2026-11-27 08:45 · LinkedIn opublikowany · 2026-11-26-seria-ai-wigilia-dzien-roboczy · https://www.linkedin.com/feed/update/urn:li:share:7531627933782765568
 - 2026-11-30 08:44 · feed · 2026-11-30-uchwala-o-powolaniu-czlonka-zarzadu · https://www.instagram.com/p/DgW5d_WmJqP/
+- 2026-11-30 08:44 · story · 2026-11-30-story-zgoda-na-powolanie-do-zarzadu · https://www.instagram.com/stories/biznesdok.pl/4041670595099908644
