@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "time": "09:00",
   "type": "feed",
-  "status": "planned",
+  "status": "handed",
   "pillar": "seria produktowa — dokument spółki",
   "temat": "uchwala-o-powolaniu-czlonka-zarzadu",
   "link": "https://biznesdok.pl/dokument/uchwala-o-powolaniu-czlonka-zarzadu",
@@ -16,5 +16,10 @@
       "sub": "Funkcja, termin i okres powołania oraz wynik głosowania."
     }
   ],
-  "caption": "Uchwałę o powołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nJak to działa:\n• w uchwale wskazujesz funkcję, termin i okres powołania,\n• zapisujesz wynik głosowania, a liczbę ważnych głosów liczy BiznesDOK,\n• dane spółki pobierasz po NIP,\n• dokument przyda się do zgłoszenia zmiany w Krajowym Rejestrze Sądowym.\n\nGdy wspólnicy powołują nową osobę do zarządu, wystarczy uzupełnić dane w kreatorze — gotową uchwałę przygotowuje BiznesDOK.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/uchwala-o-powolaniu-czlonka-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=uchwala-o-powolaniu-czlonka-zarzadu\n\n#spółkazoo #zarząd #wspólnicy #przedsiębiorca #biznesdok"
+  "caption": "Uchwałę o powołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nJak to działa:\n• w uchwale wskazujesz funkcję, termin i okres powołania,\n• zapisujesz wynik głosowania, a liczbę ważnych głosów liczy BiznesDOK,\n• dane spółki pobierasz po NIP,\n• dokument przyda się do zgłoszenia zmiany w Krajowym Rejestrze Sądowym.\n\nGdy wspólnicy powołują nową osobę do zarządu, wystarczy uzupełnić dane w kreatorze — gotową uchwałę przygotowuje BiznesDOK.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/uchwala-o-powolaniu-czlonka-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=uchwala-o-powolaniu-czlonka-zarzadu\n\n#spółkazoo #zarząd #wspólnicy #przedsiębiorca #biznesdok",
+  "handedAt": "2026-12-01T07:44:59.252Z",
+  "buffer": {
+    "postId": "6b0e7afb0da1630b29d58e84",
+    "dueAt": "2026-12-01T08:00:00.000Z"
+  }
 }

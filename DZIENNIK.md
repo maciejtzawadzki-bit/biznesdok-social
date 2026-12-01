@@ -135,3 +135,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-11-30 08:44 · story · 2026-11-30-story-zgoda-na-powolanie-do-zarzadu · https://www.instagram.com/stories/biznesdok.pl/4041670595099908644
 - 2026-12-01 08:44 · carousel · 2026-12-01-poradnik-zatrudnienie-bledy · https://www.instagram.com/p/DgZePXMlbcB/
 - 2026-12-01 08:44 · story · 2026-12-01-story-informacja-o-adresie-siedziby-udzialowca · https://www.instagram.com/stories/biznesdok.pl/4042395263255278668
+- 2026-12-01 08:44 · LinkedIn · 2026-12-01-uchwala-o-powolaniu-czlonka-zarzadu · przekazany do Buffer na 2026-12-01T08:00:00.000Z
