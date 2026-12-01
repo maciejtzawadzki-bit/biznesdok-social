@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "informacja-o-adresie-siedziby-udzialowca",
   "link": "https://biznesdok.pl/dokument/informacja-o-adresie-siedziby-udzialowca",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/informacja-o-adresie-siedziby-udzialowca"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-01T07:44:55.037Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4042395263255278668",
+  "mediaId": "18418834315095964"
 }
