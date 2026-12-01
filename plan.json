@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-01T07:45:31.327Z",
+  "zaktualizowano": "2026-12-01T07:46:06.387Z",
   "posty": [
     {
       "id": "2026-11-24-poradnik-zmiana-zarzadu-kroki",
@@ -218,13 +218,11 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria produktowa — dokument spółki",
-      "status": "planned",
+      "status": "handed",
       "naglowek": "Uchwałę o powołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Uchwałę o powołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nJak to działa:\n• w uchwale wskazujesz funkcję, termin i okres powołania,\n• zapisujesz wynik głosowania, a liczbę ważnych głosów liczy BiznesDOK,\n• dane spółki pobierasz po NIP,\n• dokument przyda się do zgłoszenia zmiany w Krajowym Rejestrze Sądowym.\n\nGdy wspólnicy powołują nową osobę do zarządu, wystarczy uzupełnić dane w kreatorze — gotową uchwałę przygotowuje BiznesDOK.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/uchwala-o-powolaniu-czlonka-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=uchwala-o-powolaniu-czlonka-zarzadu\n\n#spółkazoo #zarząd #wspólnicy #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/uchwala-o-powolaniu-czlonka-zarzadu",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/linkedin-2026-12-01-uchwala-o-powolaniu-czlonka-zarzadu-01-7d175c35.jpg"
-      ],
+      "obrazy": [],
       "permalink": null,
       "uwagi": []
     },
@@ -235,14 +233,12 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Informacja o adresie siedziby udziałowca: przygotujesz ją w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nDokumenty spółki\nInformacja o adresie siedziby udziałowca: przygotujesz ją w BiznesDOK.\nGdy jedynym udziałowcem spółki z o.o. jest osoba prawna. Udziałowca wyszukujesz po NIP.\nbiznesdok.pl/dokument/informacja-o-adresie-siedziby-udzialowca\nLink: https://biznesdok.pl/dokument/informacja-o-adresie-siedziby-udzialowca",
       "link": "https://biznesdok.pl/dokument/informacja-o-adresie-siedziby-udzialowca",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-01-story-informacja-o-adresie-siedziby-udzialowca-01-c60fb953.jpg"
-      ],
-      "permalink": null,
+      "obrazy": [],
+      "permalink": "https://www.instagram.com/stories/biznesdok.pl/4042395263255278668",
       "uwagi": []
     },
     {
