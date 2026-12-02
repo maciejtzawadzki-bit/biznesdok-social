@@ -3,7 +3,7 @@
   "date": "2026-12-02",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "wypowiedzenie-umowy-zlecenia",
   "link": "https://biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-02T07:45:16.274Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4043120170553374825",
+  "mediaId": "18650107249011593"
 }
