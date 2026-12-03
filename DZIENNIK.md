@@ -140,3 +140,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-02 08:44 · story · 2026-12-02-story-wypowiedzenie-umowy-zlecenia · https://www.instagram.com/stories/biznesdok.pl/4043120170553374825
 - 2026-12-02 08:45 · LinkedIn opublikowany · 2026-12-01-uchwala-o-powolaniu-czlonka-zarzadu · https://www.linkedin.com/feed/update/urn:li:share:7533439856971022338
 - 2026-12-03 08:44 · feed · 2026-12-03-umowa-o-prace-na-czas-okreslony · https://www.instagram.com/p/Dgen0YYJZ9u/
+- 2026-12-03 08:44 · story · 2026-12-03-story-protokol-nzw-wynagrodzenie-czlonka-zarzadu · https://www.instagram.com/stories/biznesdok.pl/4043844775618309719
