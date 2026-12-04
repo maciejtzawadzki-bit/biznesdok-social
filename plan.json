@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-04T07:44:38.060Z",
+  "zaktualizowano": "2026-12-04T07:45:08.000Z",
   "posty": [
     {
       "id": "2026-11-27-seria-ai-wigilia-dzien-roboczy",
@@ -158,12 +158,12 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria produktowa — dokument spółki",
-      "status": "handed",
+      "status": "published",
       "naglowek": "Zgodę na powołanie do zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Zgodę na powołanie do zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nJak to działa:\n• osoba powoływana składa pisemną zgodę,\n• w zgodzie jest funkcja i adres do doręczeń,\n• dokument przyda się m.in. do zgłoszenia zmiany w Krajowym Rejestrze Sądowym.\n\nGdy do zarządu wchodzi nowa osoba, wystarczy uzupełnić dane w kreatorze — gotową zgodę przygotowuje BiznesDOK.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/zgoda-na-powolanie-do-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=zgoda-na-powolanie-do-zarzadu\n\n#spółkazoo #zarząd #wspólnicy #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/zgoda-na-powolanie-do-zarzadu",
       "obrazy": [],
-      "permalink": null,
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534164720698761217",
       "uwagi": []
     },
     {
@@ -203,14 +203,12 @@
       "time": "12:30",
       "type": "story",
       "rubric": "bezpłatne narzędzie",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Dni robocze między dwiema datami policzysz bezpłatnie.",
       "podpis": "Relacja (bez opisu), na grafice:\nBezpłatne narzędzie\nDni robocze między dwiema datami policzysz bezpłatnie.\nBez weekendów i świąt, z Wigilią wolną od 2025 r. Bez konta i bez e-maila.\nbiznesdok.pl/kalkulator-dni-roboczych\nLink: https://biznesdok.pl/kalkulator-dni-roboczych",
       "link": "https://biznesdok.pl/kalkulator-dni-roboczych",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-04-story-kalkulator-dni-roboczych-01-a1d4087d.jpg"
-      ],
-      "permalink": null,
+      "obrazy": [],
+      "permalink": "https://www.instagram.com/stories/biznesdok.pl/4044569289885643755",
       "uwagi": []
     },
     {
