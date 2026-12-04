@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-14-story-lista-wspolnikow",
+  "date": "2026-12-14",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "płatny dokument",
+  "temat": "lista-wspolnikow",
+  "link": "https://biznesdok.pl/dokument/lista-wspolnikow",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Spółka — wspólnicy i udziały",
+      "text": "Listę wspólników do złożenia w Krajowym Rejestrze Sądowym [[przygotujesz w BiznesDOK.]]",
+      "sub": "Stan na wskazany dzień. Łączną wartość udziałów każdego wspólnika liczy BiznesDOK.",
+      "note": "biznesdok.pl/dokument/lista-wspolnikow"
+    }
+  ],
+  "caption": ""
+}

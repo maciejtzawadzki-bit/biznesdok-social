@@ -125,3 +125,12 @@
 - Tydzień od 2026-12-07: proporcje zgodne.
 - Płatne dokumenty bez publikacji w 28 dniach: 0 z 25.
 - Tematy w sezonie: umowa-o-prace-na-czas-okreslony, wypowiedzenie-umowy-o-prace-przez-pracodawce, zgoda-na-wykorzystanie-wizerunku, kalkulator-okresu-wypowiedzenia.
+
+## 2026-12-04 (tydzień 30.11–04.12)
+
+- Obserwujący: 6 (media: 59)
+- Opublikowano: 5 postów w feedzie (uchwała o powołaniu członka zarządu, poradnik o błędach przy zatrudnieniu, wypowiedzenie umowy o pracę, umowa o pracę na czas określony, wniosek o urlop) oraz relacje. Zasięgi feedu: 4, 6, 4, 3, 1 (piątek jeszcze w toku); zapisy i udostępnienia 0.
+- Najlepszy post: karuzela z poradnika o błędach przy zatrudnieniu (zasięg 6).
+- Wniosek na kolejny tydzień: karuzele z poradnika nadal dają najwyższe zasięgi, więc 15.12 wraca karuzela (błędy przy zmianie zarządu, inne hasła niż 24.11); 18.12 bezpłatne świadectwo pracy w sezonie końca roku.
+### Zgodność treści (2026-12-04)
+Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.

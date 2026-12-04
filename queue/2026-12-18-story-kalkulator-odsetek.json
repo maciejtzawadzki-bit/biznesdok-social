@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-18-story-kalkulator-odsetek",
+  "date": "2026-12-18",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "bezpłatne narzędzie",
+  "temat": "kalkulator-odsetek",
+  "link": "https://biznesdok.pl/kalkulator-odsetek",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Bezpłatne narzędzie",
+      "text": "Odsetki od niezapłaconych faktur policzysz [[w kalkulatorze BiznesDOK — bezpłatnie, bez konta.]]",
+      "sub": "Dla jednej faktury albo kilku. Stawki i sposób obliczenia na widoku.",
+      "note": "biznesdok.pl/kalkulator-odsetek"
+    }
+  ],
+  "caption": ""
+}
