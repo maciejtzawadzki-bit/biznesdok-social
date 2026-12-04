@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "bezpłatne narzędzie",
   "temat": "kalkulator-dni-roboczych",
   "link": "https://biznesdok.pl/kalkulator-dni-roboczych",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/kalkulator-dni-roboczych"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-04T07:44:19.225Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4044569289885643755",
+  "mediaId": "18029982077863468"
 }
