@@ -142,3 +142,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-03 08:44 · feed · 2026-12-03-umowa-o-prace-na-czas-okreslony · https://www.instagram.com/p/Dgen0YYJZ9u/
 - 2026-12-03 08:44 · story · 2026-12-03-story-protokol-nzw-wynagrodzenie-czlonka-zarzadu · https://www.instagram.com/stories/biznesdok.pl/4043844775618309719
 - 2026-12-03 08:44 · LinkedIn · 2026-12-03-zgoda-na-powolanie-do-zarzadu · przekazany do Buffer na 2026-12-03T08:00:00.000Z
+- 2026-12-04 08:43 · feed · 2026-12-04-wniosek-o-urlop-wypoczynkowy · https://www.instagram.com/p/DghMjtMnQ8E/
