@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "time": "09:00",
   "type": "feed",
-  "status": "handed",
+  "status": "published",
   "pillar": "seria produktowa — dokument spółki",
   "temat": "zgoda-na-powolanie-do-zarzadu",
   "link": "https://biznesdok.pl/dokument/zgoda-na-powolanie-do-zarzadu",
@@ -21,5 +21,7 @@
   "buffer": {
     "postId": "6b111df7d3dcc50e95283acb",
     "dueAt": "2026-12-03T08:00:00.000Z"
-  }
+  },
+  "publishedAt": "2026-12-03T08:00:48.016Z",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7534164720698761217"
 }

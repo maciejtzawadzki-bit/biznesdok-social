@@ -144,3 +144,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-03 08:44 · LinkedIn · 2026-12-03-zgoda-na-powolanie-do-zarzadu · przekazany do Buffer na 2026-12-03T08:00:00.000Z
 - 2026-12-04 08:43 · feed · 2026-12-04-wniosek-o-urlop-wypoczynkowy · https://www.instagram.com/p/DghMjtMnQ8E/
 - 2026-12-04 08:43 · story · 2026-12-04-story-kalkulator-dni-roboczych · https://www.instagram.com/stories/biznesdok.pl/4044569289885643755
+- 2026-12-04 08:44 · LinkedIn opublikowany · 2026-12-03-zgoda-na-powolanie-do-zarzadu · https://www.linkedin.com/feed/update/urn:li:share:7534164720698761217
