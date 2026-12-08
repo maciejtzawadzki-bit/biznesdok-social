@@ -149,3 +149,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-07 08:43 · story · 2026-12-07-story-wypowiedzenie-zmieniajace · https://www.instagram.com/stories/biznesdok.pl/4046743680749772198
 - 2026-12-08 08:43 · carousel · 2026-12-08-poradnik-odsetki-i-rekompensata · https://www.instagram.com/p/DgrfwS4gMSG/
 - 2026-12-08 08:43 · story · 2026-12-08-story-ksiega-udzialow · https://www.instagram.com/stories/biznesdok.pl/4047468478264528531
+- 2026-12-08 08:44 · LinkedIn · 2026-12-08-lista-osob-uprawnionych-do-powolania-zarzadu · przekazany do Buffer na 2026-12-08T08:00:00.000Z
