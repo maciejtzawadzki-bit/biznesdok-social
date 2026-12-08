@@ -147,3 +147,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-04 08:44 · LinkedIn opublikowany · 2026-12-03-zgoda-na-powolanie-do-zarzadu · https://www.linkedin.com/feed/update/urn:li:share:7534164720698761217
 - 2026-12-07 08:43 · feed · 2026-12-07-ostateczne-wezwanie-do-zaplaty · https://www.instagram.com/p/Dgo69D8IGxl/
 - 2026-12-07 08:43 · story · 2026-12-07-story-wypowiedzenie-zmieniajace · https://www.instagram.com/stories/biznesdok.pl/4046743680749772198
+- 2026-12-08 08:43 · carousel · 2026-12-08-poradnik-odsetki-i-rekompensata · https://www.instagram.com/p/DgrfwS4gMSG/
