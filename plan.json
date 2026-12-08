@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-08T07:44:52.107Z",
+  "zaktualizowano": "2026-12-08T07:45:34.612Z",
   "posty": [
     {
       "id": "2026-12-01-poradnik-zatrudnienie-bledy",
@@ -203,13 +203,11 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria produktowa — dokument spółki",
-      "status": "planned",
+      "status": "handed",
       "naglowek": "Listę osób uprawnionych do powołania zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Listę osób uprawnionych do powołania zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nTen dokument przydaje się, gdy wspólnikiem spółki z o.o. jest osoba prawna. W dokumencie wskazujesz organ reprezentacji takiego wspólnika i jego adres do doręczeń. To dokument do postępowania rejestrowego.\n\nJak to działa:\n• dane spółki pobierasz po NIP,\n• dane wspólnika będącego osobą prawną wpisujesz raz w kreatorze,\n• resztę przygotowuje BiznesDOK.\n\nPrzy zmianie w zarządzie spółki z o.o. wniosek do Krajowego Rejestru Sądowego (KRS) składa się elektronicznie w ciągu 7 dni od dnia zmiany, więc dokumenty warto mieć gotowe wcześniej.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/lista-osob-uprawnionych-do-powolania-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=lista-osob-uprawnionych-do-powolania-zarzadu\n\n#spółkazoo #zarząd #KRS #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/lista-osob-uprawnionych-do-powolania-zarzadu",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/linkedin-2026-12-08-lista-osob-uprawnionych-do-powolania-zarzadu-01-87cd0307.jpg"
-      ],
+      "obrazy": [],
       "permalink": null,
       "uwagi": []
     },
@@ -220,14 +218,12 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Księgę udziałów spółki z o.o. przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nSpółka — wspólnicy i udziały\nKsięgę udziałów spółki z o.o. przygotujesz w BiznesDOK.\nWspólnicy, liczba i wartość udziałów oraz zmiany ich własności. Łączną wartość udziałów każdego wspólnika liczy BiznesDOK.\nbiznesdok.pl/dokument/ksiega-udzialow\nLink: https://biznesdok.pl/dokument/ksiega-udzialow",
       "link": "https://biznesdok.pl/dokument/ksiega-udzialow",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-08-story-ksiega-udzialow-01-83e1221b.jpg"
-      ],
-      "permalink": null,
+      "obrazy": [],
+      "permalink": "https://www.instagram.com/stories/biznesdok.pl/4047468478264528531",
       "uwagi": []
     },
     {
