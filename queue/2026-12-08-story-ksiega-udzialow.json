@@ -3,7 +3,7 @@
   "date": "2026-12-08",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "ksiega-udzialow",
   "link": "https://biznesdok.pl/dokument/ksiega-udzialow",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/ksiega-udzialow"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-08T07:44:29.288Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4047468478264528531",
+  "mediaId": "18122651995975800"
 }
