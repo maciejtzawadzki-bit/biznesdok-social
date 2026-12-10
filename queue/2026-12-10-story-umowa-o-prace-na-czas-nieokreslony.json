@@ -3,7 +3,7 @@
   "date": "2026-12-10",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "umowa-o-prace-na-czas-nieokreslony",
   "link": "https://biznesdok.pl/dokument/umowa-o-prace-na-czas-nieokreslony",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/umowa-o-prace-na-czas-nieokreslony"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-10T07:44:12.650Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4048917877826027876",
+  "mediaId": "18084313808397646"
 }

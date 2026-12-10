@@ -154,3 +154,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-09 08:43 · story · 2026-12-09-story-protokol-z-posiedzenia-zarzadu · https://www.instagram.com/stories/biznesdok.pl/4048193155077282198
 - 2026-12-09 08:44 · LinkedIn opublikowany · 2026-12-08-lista-osob-uprawnionych-do-powolania-zarzadu · https://www.linkedin.com/feed/update/urn:li:share:7535976641987141632
 - 2026-12-10 08:43 · feed · 2026-12-10-aneks-do-umowy · https://www.instagram.com/p/DgwpTw_DMBS/
+- 2026-12-10 08:43 · story · 2026-12-10-story-umowa-o-prace-na-czas-nieokreslony · https://www.instagram.com/stories/biznesdok.pl/4048917877826027876
