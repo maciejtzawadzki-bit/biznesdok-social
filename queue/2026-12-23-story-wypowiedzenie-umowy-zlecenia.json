@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-23-story-wypowiedzenie-umowy-zlecenia",
+  "date": "2026-12-23",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "płatny dokument",
+  "temat": "wypowiedzenie-umowy-zlecenia",
+  "link": "https://biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Zatrudnienie",
+      "text": "Gdy zleceniodawca kończy umowę zlecenia, wypowiedzenie [[przygotujesz w BiznesDOK.]]",
+      "sub": "Okres wypowiedzenia jak w umowie. PDF albo edytowalny Word.",
+      "note": "biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia"
+    }
+  ],
+  "caption": ""
+}

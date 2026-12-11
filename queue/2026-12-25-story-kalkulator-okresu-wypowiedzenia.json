@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-25-story-kalkulator-okresu-wypowiedzenia",
+  "date": "2026-12-25",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "bezpłatne narzędzie",
+  "temat": "kalkulator-okresu-wypowiedzenia",
+  "link": "https://biznesdok.pl/kalkulator-okresu-wypowiedzenia",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Bezpłatne narzędzie",
+      "text": "Dzień rozwiązania umowy o pracę i okres wypowiedzenia [[policzysz w kalkulatorze BiznesDOK — bezpłatnie, bez konta.]]",
+      "sub": "Także gdy staż rośnie w trakcie wypowiedzenia.",
+      "note": "biznesdok.pl/kalkulator-okresu-wypowiedzenia"
+    }
+  ],
+  "caption": ""
+}

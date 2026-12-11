@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-25-seria-ai-odsetki-jedna-stawka",
+  "date": "2026-12-25",
+  "time": "08:30",
+  "type": "carousel",
+  "status": "planned",
+  "pillar": "seria AI",
+  "temat": "kalkulator-odsetek",
+  "link": "https://biznesdok.pl/kalkulator-odsetek",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "AI zawiodło? Decyduje prawnik",
+      "text": "„Odsetki od starej faktury liczy się jedną, dzisiejszą stawką za cały okres.”",
+      "size": 60
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Jak jest naprawdę",
+      "text": "Stawki odsetek [[zmieniają się w czasie.]]",
+      "size": 68,
+      "sub": "Kalkulator BiznesDOK stosuje właściwe stawki dla poszczególnych okresów i pokazuje sposób obliczenia."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Decyduje prawnik",
+      "text": "Technologia ułatwia. [[Decyduje prawnik.]]",
+      "size": 84,
+      "sub": "Odsetki od jednej faktury albo kilku policzysz w kalkulatorze BiznesDOK — bezpłatnie, bez konta.",
+      "note": "Źródło: kalkulator na biznesdok.pl"
+    }
+  ],
+  "caption": "Seria „AI zawiodło? Decyduje prawnik”: typowy kłopot i poprawna informacja.\n\nKłopot: przekonanie, że odsetki od starej faktury liczy się jedną, dzisiejszą stawką za cały okres.\n\nFakt: stawki odsetek ustawowych za opóźnienie w transakcjach handlowych zmieniają się w czasie. Kalkulator BiznesDOK stosuje właściwe stawki dla poszczególnych okresów i pokazuje sposób obliczenia. Źródło: kalkulator odsetek na biznesdok.pl.\n\nTechnologia ułatwia, decyduje prawnik.\n\nLink w bio → Narzędzia.\n\n#odsetki #faktura #należności #przedsiębiorca #prawnik #biznesdok",
+  "seria": "ai-zawiodlo",
+  "temat_serii": "odsetki-jedna-stawka"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-22-poradnik-zatrudnienie-pytania",
+  "date": "2026-12-22",
+  "time": "08:30",
+  "type": "carousel",
+  "status": "planned",
+  "pillar": "poradnik + dokumenty",
+  "temat": "poradniki/zatrudnienie-pracownika-na-umowe-o-prace",
+  "link": "https://biznesdok.pl/poradniki/zatrudnienie-pracownika-na-umowe-o-prace",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Poradnik dla pracodawców",
+      "text": "Zatrudnienie pracownika: odpowiedzi na [[dwa najczęstsze pytania.]]",
+      "size": 72,
+      "sub": "Z poradnika BiznesDOK o zatrudnieniu na umowę o pracę."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Kiedy podpisać umowę",
+      "text": "Umowę podpisujesz [[przed dopuszczeniem do pracy.]]",
+      "size": 68,
+      "sub": "Może to być pierwszy dzień — byle zanim pracownik zacznie wykonywać obowiązki. Wcześniej muszą być badania wstępne i szkolenie BHP."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Informacja o warunkach",
+      "text": "Nie musi być osobnym dokumentem — [[może być załącznikiem do umowy.]]",
+      "size": 64,
+      "sub": "Przekazujesz ją w ciągu 7 dni od dopuszczenia do pracy. W umowach BiznesDOK jest załącznikiem, więc dostajesz ją od razu."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Dokumenty",
+      "text": "Umowę o pracę na czas określony albo nieokreślony [[przygotujesz w BiznesDOK.]]",
+      "size": 72,
+      "sub": "Na wzorach przygotowanych przez prawnika.",
+      "note": "Pełny poradnik: link w bio"
+    }
+  ],
+  "caption": "Poradnik o zatrudnieniu pracownika odpowiada też na pytania, które pracodawcy zadają najczęściej. W karuzeli dwa z nich: kiedy podpisać umowę i czy informacja o warunkach zatrudnienia musi być osobnym dokumentem.\n\nUmowę o pracę razem z informacją o warunkach zatrudnienia przygotujesz w BiznesDOK na wzorach przygotowanych przez prawnika. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nPełny poradnik: link w bio → Poradniki.\n\n#umowaopracę #zatrudnienie #pracodawca #kadry #prawopracy #biznesdok"
+}

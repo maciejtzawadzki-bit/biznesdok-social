@@ -134,3 +134,12 @@
 - Wniosek na kolejny tydzień: karuzele z poradnika nadal dają najwyższe zasięgi, więc 15.12 wraca karuzela (błędy przy zmianie zarządu, inne hasła niż 24.11); 18.12 bezpłatne świadectwo pracy w sezonie końca roku.
 ### Zgodność treści (2026-12-04)
 Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
+
+## 2026-12-11 (tydzień 07.12–11.12)
+
+- Obserwujący: 6 (media: 69)
+- Opublikowano: 5 postów w feedzie (wezwanie do zapłaty, karuzela „odsetki i rekompensata”, umowa o współpracy biznesowej, aneks do umowy, odcinek serii AI o przedawnieniu faktury) oraz relacje. Zasięgi feedu: 3, 4, 3, 2, 1 (piątek jeszcze w toku); polubienia 1–2, zapisy, udostępnienia i komentarze 0.
+- Najlepszy post: karuzela z poradnika o odsetkach (zasięg 4).
+- Wniosek na kolejny tydzień: karuzele z poradnika nadal najwyżej, więc 22.12 wraca karuzela (pytania o zatrudnienie, inne hasła niż 01.12); w sezonie końca roku wypowiedzenia i umowa na czas określony, 25.12 odcinek serii AI o odsetkach.
+### Zgodność treści (2026-12-11)
+Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
