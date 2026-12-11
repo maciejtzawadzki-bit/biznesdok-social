@@ -156,3 +156,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-10 08:43 · feed · 2026-12-10-aneks-do-umowy · https://www.instagram.com/p/DgwpTw_DMBS/
 - 2026-12-10 08:43 · story · 2026-12-10-story-umowa-o-prace-na-czas-nieokreslony · https://www.instagram.com/stories/biznesdok.pl/4048917877826027876
 - 2026-12-10 08:44 · LinkedIn · 2026-12-10-seria-ai-odsetki-jedna-stawka · przekazany do Buffer na 2026-12-10T08:00:00.000Z
+- 2026-12-11 08:43 · carousel · 2026-12-11-seria-ai-przedawnienie-faktury · https://www.instagram.com/p/DgzOJG1Cd21/
