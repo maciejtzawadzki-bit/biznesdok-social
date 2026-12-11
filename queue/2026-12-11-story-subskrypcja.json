@@ -3,7 +3,7 @@
   "date": "2026-12-11",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "Subskrypcja",
   "temat": "subskrypcja",
   "link": "https://biznesdok.pl/subskrypcja",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/subskrypcja"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-11T07:44:30.895Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4049642813150682897",
+  "mediaId": "17982139554156528"
 }
