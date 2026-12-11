@@ -3,7 +3,7 @@
   "date": "2026-12-10",
   "time": "09:00",
   "type": "feed",
-  "status": "handed",
+  "status": "published",
   "pillar": "seria AI",
   "temat": "kalkulator-odsetek",
   "link": "https://biznesdok.pl/kalkulator-odsetek",
@@ -22,5 +22,7 @@
   "buffer": {
     "postId": "6b1a5850daef79825d86dab2",
     "dueAt": "2026-12-10T08:00:00.000Z"
-  }
+  },
+  "publishedAt": "2026-12-10T08:00:39.540Z",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7536701400819347456"
 }
