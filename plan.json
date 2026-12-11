@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-11T07:44:53.262Z",
+  "zaktualizowano": "2026-12-11T07:45:30.851Z",
   "posty": [
     {
       "id": "2026-12-04-wniosek-o-urlop-wypoczynkowy",
@@ -158,12 +158,12 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria AI",
-      "status": "handed",
+      "status": "published",
       "naglowek": "Seria „AI zawiodło? Decyduje prawnik”: typowy kłopot i poprawna informacja.",
       "podpis": "Seria „AI zawiodło? Decyduje prawnik”: typowy kłopot i poprawna informacja.\n\nKłopot: przekonanie, że odsetki od starej faktury liczy się jedną, dzisiejszą stawką za cały okres.\n\nFakt: stawki odsetek ustawowych za opóźnienie w transakcjach handlowych zmieniają się w czasie. Kalkulator BiznesDOK stosuje właściwe stawki dla poszczególnych okresów i pokazuje sposób obliczenia.\n\nOdsetki od jednej faktury albo kilku policzysz w kalkulatorze BiznesDOK bezpłatnie, bez konta i bez e-maila. Technologia ułatwia, decyduje prawnik.\n\nhttps://biznesdok.pl/kalkulator-odsetek?utm_source=linkedin&utm_medium=social&utm_campaign=seria-ai-odsetki-jedna-stawka\n\n#odsetki #faktura #należności #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/kalkulator-odsetek",
       "obrazy": [],
-      "permalink": null,
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7536701400819347456",
       "uwagi": []
     },
     {
@@ -203,14 +203,12 @@
       "time": "12:30",
       "type": "story",
       "rubric": "Subskrypcja",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Płatne dokumenty BiznesDOK w PDF i Word — w jednej Subskrypcji.",
       "podpis": "Relacja (bez opisu), na grafice:\nSubskrypcja BiznesDOK\nPłatne dokumenty BiznesDOK w PDF i Word — w jednej Subskrypcji.\nNowe dokumenty dochodzą bez dopłat. Rezygnujesz w każdej chwili — dostęp do końca opłaconego miesiąca.\nbiznesdok.pl/subskrypcja\nLink: https://biznesdok.pl/subskrypcja",
       "link": "https://biznesdok.pl/subskrypcja",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-11-story-subskrypcja-01-875afcbf.jpg"
-      ],
-      "permalink": null,
+      "obrazy": [],
+      "permalink": "https://www.instagram.com/stories/biznesdok.pl/4049642813150682897",
       "uwagi": []
     },
     {
