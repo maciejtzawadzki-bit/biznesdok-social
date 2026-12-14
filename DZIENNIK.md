@@ -160,3 +160,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-11 08:43 · story · 2026-12-11-story-subskrypcja · https://www.instagram.com/stories/biznesdok.pl/4049642813150682897
 - 2026-12-11 08:44 · LinkedIn opublikowany · 2026-12-10-seria-ai-odsetki-jedna-stawka · https://www.linkedin.com/feed/update/urn:li:share:7536701400819347456
 - 2026-12-14 08:44 · feed · 2026-12-14-lista-osob-uprawnionych-do-powolania-zarzadu · https://www.instagram.com/p/Dg68l5aISd3/
+- 2026-12-14 08:44 · story · 2026-12-14-story-lista-wspolnikow · https://www.instagram.com/stories/biznesdok.pl/4051817421824168349

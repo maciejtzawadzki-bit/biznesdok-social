@@ -3,7 +3,7 @@
   "date": "2026-12-14",
   "time": "12:30",
   "type": "story",
-  "status": "planned",
+  "status": "published",
   "pillar": "płatny dokument",
   "temat": "lista-wspolnikow",
   "link": "https://biznesdok.pl/dokument/lista-wspolnikow",
@@ -16,5 +16,8 @@
       "note": "biznesdok.pl/dokument/lista-wspolnikow"
     }
   ],
-  "caption": ""
+  "caption": "",
+  "publishedAt": "2026-12-14T07:45:03.946Z",
+  "permalink": "https://www.instagram.com/stories/biznesdok.pl/4051817421824168349",
+  "mediaId": "17930278494200834"
 }
