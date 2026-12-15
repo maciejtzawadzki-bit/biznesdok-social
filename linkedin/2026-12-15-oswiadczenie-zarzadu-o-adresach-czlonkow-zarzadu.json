@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "time": "09:00",
   "type": "feed",
-  "status": "planned",
+  "status": "handed",
   "pillar": "seria produktowa — dokument spółki",
   "temat": "oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu",
   "link": "https://biznesdok.pl/dokument/oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu",
@@ -16,5 +16,10 @@
       "sub": "Adresy do doręczeń wszystkich członków zarządu w jednym oświadczeniu."
     }
   ],
-  "caption": "Oświadczenie zarządu o adresach członków zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nTo dokument do postępowania rejestrowego: adresy do doręczeń członków zarządu zebrane w jednym oświadczeniu. Przyda się przy wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym (KRS), który przy zmianie w zarządzie składa się elektronicznie w ciągu 7 dni od dnia zmiany.\n\nJak to działa:\n• dane spółki pobierasz po NIP,\n• adresy członków zarządu wpisujesz raz w kreatorze,\n• resztę przygotowuje BiznesDOK.\n\nWarto mieć dokumenty gotowe wcześniej, zanim zmiana w zarządzie stanie się faktem.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu\n\n#spółkazoo #zarząd #KRS #przedsiębiorca #biznesdok"
+  "caption": "Oświadczenie zarządu o adresach członków zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nTo dokument do postępowania rejestrowego: adresy do doręczeń członków zarządu zebrane w jednym oświadczeniu. Przyda się przy wniosku o zmianę wpisu w Krajowym Rejestrze Sądowym (KRS), który przy zmianie w zarządzie składa się elektronicznie w ciągu 7 dni od dnia zmiany.\n\nJak to działa:\n• dane spółki pobierasz po NIP,\n• adresy członków zarządu wpisujesz raz w kreatorze,\n• resztę przygotowuje BiznesDOK.\n\nWarto mieć dokumenty gotowe wcześniej, zanim zmiana w zarządzie stanie się faktem.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu?utm_source=linkedin&utm_medium=social&utm_campaign=oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu\n\n#spółkazoo #zarząd #KRS #przedsiębiorca #biznesdok",
+  "handedAt": "2026-12-15T07:45:33.331Z",
+  "buffer": {
+    "postId": "6b20f01da5cb3e7f610fc11f",
+    "dueAt": "2026-12-15T08:00:00.000Z"
+  }
 }

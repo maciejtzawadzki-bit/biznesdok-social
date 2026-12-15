@@ -163,3 +163,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-14 08:44 · story · 2026-12-14-story-lista-wspolnikow · https://www.instagram.com/stories/biznesdok.pl/4051817421824168349
 - 2026-12-15 08:44 · carousel · 2026-12-15-poradnik-zmiana-zarzadu-bledy · https://www.instagram.com/p/Dg9hblfDNjO/
 - 2026-12-15 08:44 · story · 2026-12-15-story-porozumienie-w-sprawie-rozwiazania-umowy-zlecenia · https://www.instagram.com/stories/biznesdok.pl/4052542388850128242
+- 2026-12-15 08:45 · LinkedIn · 2026-12-15-oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu · przekazany do Buffer na 2026-12-15T08:00:00.000Z
