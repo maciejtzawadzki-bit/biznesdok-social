@@ -1,36 +1,6 @@
 {
-  "zaktualizowano": "2026-12-14T07:46:19.387Z",
+  "zaktualizowano": "2026-12-15T07:45:58.627Z",
   "posty": [
-    {
-      "id": "2026-12-07-ostateczne-wezwanie-do-zaplaty",
-      "kanal": "instagram",
-      "date": "2026-12-07",
-      "time": "08:30",
-      "type": "feed",
-      "rubric": "płatny dokument",
-      "status": "published",
-      "naglowek": "Dokumenty przygotowane przez prawników. Dopasowane technologią.",
-      "podpis": "Dokumenty przygotowane przez prawników. Dopasowane technologią.\n\nKoniec roku to dobry moment na uporządkowanie należności. Ostateczne wezwanie do zapłaty przygotujesz w BiznesDOK dla firm z polskim numerem NIP, czyli w sprzedaży między firmami w Polsce.\n\nW dokumencie jest termin zapłaty, numer rachunku i informacja o dalszych krokach, a dokument ma indywidualny identyfikator BiznesDOK. Pobierasz PDF albo edytowalny Word.\n\nLink w bio → Dokumenty.\n\n#wezwaniedozapłaty #należności #faktura #koniecroku #firma #biznesdok",
-      "link": "https://biznesdok.pl/ostateczne-wezwanie-do-zaplaty",
-      "obrazy": [],
-      "permalink": "https://www.instagram.com/p/Dgo69D8IGxl/",
-      "uwagi": []
-    },
-    {
-      "id": "2026-12-07-story-wypowiedzenie-zmieniajace",
-      "kanal": "instagram",
-      "date": "2026-12-07",
-      "time": "12:30",
-      "type": "story",
-      "rubric": "płatny dokument",
-      "status": "published",
-      "naglowek": "Zmiana wynagrodzeń od nowego roku: wypowiedzenie zmieniające przygotujesz w BiznesDOK.",
-      "podpis": "Relacja (bez opisu), na grafice:\nZatrudnienie\nZmiana wynagrodzeń od nowego roku: wypowiedzenie zmieniające przygotujesz w BiznesDOK.\nPismo z nowymi warunkami pracy lub płacy; termin odmowy i data rozwiązania umowy w razie odmowy są w dokumencie.\nbiznesdok.pl/dokument/wypowiedzenie-zmieniajace-warunki-pracy-lub-placy\nLink: https://biznesdok.pl/dokument/wypowiedzenie-zmieniajace-warunki-pracy-lub-placy",
-      "link": "https://biznesdok.pl/dokument/wypowiedzenie-zmieniajace-warunki-pracy-lub-placy",
-      "obrazy": [],
-      "permalink": "https://www.instagram.com/stories/biznesdok.pl/4046743680749772198",
-      "uwagi": []
-    },
     {
       "id": "2026-12-08-poradnik-odsetki-i-rekompensata",
       "kanal": "instagram",
@@ -218,17 +188,12 @@
       "time": "08:30",
       "type": "carousel",
       "rubric": "poradnik + dokumenty",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Zmiana w zarządzie spółki z o.o. wymaga kilku dokumentów i wniosku do Krajowego Rejestru Sądowego (KRS). W karuzeli: trzy błędy z poradnika BiznesDOK, przez któ",
       "podpis": "Zmiana w zarządzie spółki z o.o. wymaga kilku dokumentów i wniosku do Krajowego Rejestru Sądowego (KRS). W karuzeli: trzy błędy z poradnika BiznesDOK, przez które wpis się przeciąga, i termin wniosku liczony od dnia zmiany.\n\nZgodę na powołanie, oświadczenie o adresach, uchwały i rezygnację przygotujesz w BiznesDOK na wzorach przygotowanych przez prawnika. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nPełny poradnik: link w bio → Poradniki.\n\n#spółkazoo #zarząd #krs #członekzarządu #uchwała #biznesdok",
       "link": "https://biznesdok.pl/poradniki/zmiana-czlonka-zarzadu-sp-z-o-o",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-15-poradnik-zmiana-zarzadu-bledy-01-2ba29610.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-15-poradnik-zmiana-zarzadu-bledy-02-2ba29610.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-15-poradnik-zmiana-zarzadu-bledy-03-2ba29610.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/biznesdok-social/main/media/plan/2026-12-15-poradnik-zmiana-zarzadu-bledy-04-2ba29610.jpg"
-      ],
-      "permalink": null,
+      "obrazy": [],
+      "permalink": "https://www.instagram.com/p/Dg9hblfDNjO/",
       "uwagi": []
     },
     {
