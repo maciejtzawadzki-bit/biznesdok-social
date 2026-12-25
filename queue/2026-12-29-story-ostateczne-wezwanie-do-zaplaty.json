@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-29-story-ostateczne-wezwanie-do-zaplaty",
+  "date": "2026-12-29",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "płatny dokument",
+  "temat": "ostateczne-wezwanie-do-zaplaty",
+  "link": "https://biznesdok.pl/ostateczne-wezwanie-do-zaplaty",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Należności",
+      "text": "Ostateczne wezwanie do zapłaty [[przygotujesz w BiznesDOK.]]",
+      "sub": "Kilka faktur w jednym wezwaniu — kwoty sumują się automatycznie.",
+      "note": "biznesdok.pl/ostateczne-wezwanie-do-zaplaty"
+    }
+  ],
+  "caption": ""
+}

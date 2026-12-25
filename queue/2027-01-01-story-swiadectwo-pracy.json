@@ -1,0 +1,20 @@
+{
+  "id": "2027-01-01-story-swiadectwo-pracy",
+  "date": "2027-01-01",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "bezpłatny dokument w sezonie",
+  "temat": "swiadectwo-pracy",
+  "link": "https://biznesdok.pl/dokument/swiadectwo-pracy",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Dokument bezpłatny",
+      "text": "Świadectwo pracy: [[bezpłatnie i bez konta]] w BiznesDOK.",
+      "sub": "Wszystkie punkty w wymaganej kolejności, wypełnione albo oznaczone „nie dotyczy”.",
+      "note": "biznesdok.pl/dokument/swiadectwo-pracy"
+    }
+  ],
+  "caption": ""
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-29-poradnik-dowody-i-doreczenie",
+  "date": "2026-12-29",
+  "time": "08:30",
+  "type": "carousel",
+  "status": "planned",
+  "pillar": "poradnik + dokumenty",
+  "temat": "poradniki/jak-odzyskac-pieniadze-za-fakture-wezwanie-do-zaplaty",
+  "link": "https://biznesdok.pl/poradniki/jak-odzyskac-pieniadze-za-fakture-wezwanie-do-zaplaty",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Poradnik",
+      "text": "Zanim wyślesz wezwanie do zapłaty, [[uporządkuj dowody i terminy.]]",
+      "size": 68,
+      "sub": "Z poradnika BiznesDOK o odzyskiwaniu pieniędzy za fakturę."
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Dowody",
+      "size": 52,
+      "text": "Co zebrać przed wezwaniem",
+      "items": [
+        [
+          "Umowa lub zamówienie",
+          "oraz faktura"
+        ],
+        [
+          "Potwierdzenie wykonania usługi",
+          "albo odbioru towaru"
+        ],
+        [
+          "Korespondencja",
+          "i termin zapłaty z faktury"
+        ]
+      ]
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Przedawnienie",
+      "text": "Roszczenia z działalności gospodarczej przedawniają się co do zasady po [[3 latach.]]",
+      "size": 64,
+      "sub": "Cena sprzedaży towarów w ramach działalności sprzedawcy — po 2 latach. Koniec terminu przypada na ostatni dzień roku kalendarzowego."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Doręczenie",
+      "text": "Wezwanie wyślij [[poleconym za potwierdzeniem odbioru]] oraz dodatkowo e‑mailem.",
+      "size": 64,
+      "sub": "Zachowaj potwierdzenie, kopię wezwania i wiadomość — pokażą, że dłużnik wiedział o roszczeniu."
+    },
+    {
+      "layout": "headline",
+      "eyebrow": "Dokument",
+      "text": "Wezwanie z listą faktur [[przygotujesz w BiznesDOK.]]",
+      "size": 72,
+      "sub": "Na wzorze przygotowanym przez prawnika.",
+      "note": "Pełny poradnik: link w bio"
+    }
+  ],
+  "caption": "Zanim wyślesz wezwanie do zapłaty, uporządkuj dowody i terminy. W karuzeli: co zebrać, jak wygląda przedawnienie roszczeń z działalności gospodarczej i jak doręczyć wezwanie, żeby dało się to udowodnić.\n\nWezwanie z listą faktur przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nPełny poradnik: link w bio → Poradniki.\n\n#faktura #należności #wezwaniedozapłaty #przedsiębiorca #firma #biznesdok"
+}

@@ -143,3 +143,12 @@ Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
 - Wniosek na kolejny tydzień: karuzele z poradnika nadal najwyżej, więc 22.12 wraca karuzela (pytania o zatrudnienie, inne hasła niż 01.12); w sezonie końca roku wypowiedzenia i umowa na czas określony, 25.12 odcinek serii AI o odsetkach.
 ### Zgodność treści (2026-12-11)
 Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
+
+## 2026-12-25 (tydzień 14.12–25.12)
+
+- Obserwujący: 7 (media: 73)
+- Opublikowano: 2 posty w feedzie (lista osób uprawnionych do powołania zarządu 14.12, karuzela „błędy przy zmianie zarządu” 15.12) oraz relacje. Zasięgi feedu: 3 i 4; polubienia 1–2, zapisy, udostępnienia i komentarze 0. Posty od 17.12 do 25.12 były wstrzymane (przerwa świąteczna) i nie wyszły.
+- Najlepszy post: karuzela z poradnika o błędach przy zmianie zarządu (zasięg 4).
+- Wniosek na kolejny tydzień: plan na 28.12–08.01 wraca do rytmu — w sezonie końca i początku roku płatne dokumenty zatrudnienia, wezwanie do zapłaty, dwie karuzele z poradników (29.12 dowody i doręczenie wezwania, 05.01 pytania o zatrudnienie), Subskrypcja 01.01, bezpłatne narzędzia w piątek 08.01.
+### Zgodność treści (2026-12-25)
+Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.

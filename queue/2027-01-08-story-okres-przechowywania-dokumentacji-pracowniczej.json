@@ -1,0 +1,20 @@
+{
+  "id": "2027-01-08-story-okres-przechowywania-dokumentacji-pracowniczej",
+  "date": "2027-01-08",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "bezpłatne narzędzie",
+  "temat": "okres-przechowywania-dokumentacji-pracowniczej",
+  "link": "https://biznesdok.pl/okres-przechowywania-dokumentacji-pracowniczej",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Narzędzie BiznesDOK",
+      "text": "Akta pracownika przechowujesz [[10 albo 50 lat]] — zależy od daty zatrudnienia.",
+      "sub": "Liczy się też, czy pracodawca złożył do Zakładu Ubezpieczeń Społecznych raport informacyjny ZUS RIA. Bezpłatnie, bez konta.",
+      "note": "biznesdok.pl/okres-przechowywania-dokumentacji-pracowniczej"
+    }
+  ],
+  "caption": ""
+}

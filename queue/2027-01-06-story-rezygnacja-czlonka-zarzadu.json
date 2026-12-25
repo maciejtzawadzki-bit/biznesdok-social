@@ -1,0 +1,20 @@
+{
+  "id": "2027-01-06-story-rezygnacja-czlonka-zarzadu",
+  "date": "2027-01-06",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "płatny dokument",
+  "temat": "rezygnacja-czlonka-zarzadu",
+  "link": "https://biznesdok.pl/dokument/rezygnacja-czlonka-zarzadu",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Spółka — zarząd",
+      "text": "Rezygnację członka zarządu z funkcji [[przygotujesz w BiznesDOK.]]",
+      "sub": "Pismo z określoną datą, do doręczenia spółce.",
+      "note": "biznesdok.pl/dokument/rezygnacja-czlonka-zarzadu"
+    }
+  ],
+  "caption": ""
+}

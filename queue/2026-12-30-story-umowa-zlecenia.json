@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-30-story-umowa-zlecenia",
+  "date": "2026-12-30",
+  "time": "12:30",
+  "type": "story",
+  "status": "planned",
+  "pillar": "płatny dokument",
+  "temat": "umowa-zlecenia",
+  "link": "https://biznesdok.pl/dokument/umowa-zlecenia",
+  "slides": [
+    {
+      "layout": "headline",
+      "eyebrow": "Zlecenia",
+      "text": "Zlecenie dla wykonawcy: umowę [[przygotujesz w BiznesDOK.]]",
+      "sub": "Stawka godzinowa lub miesięczna i okres wypowiedzenia — w brzmieniu przygotowanym przez prawnika.",
+      "note": "biznesdok.pl/dokument/umowa-zlecenia"
+    }
+  ],
+  "caption": ""
+}
