@@ -6,6 +6,17 @@ Zasady biznesowe, decyzje właściciela i konfiguracja: repo `maciejtzawadzki-bi
 
 **Kierunek (decyzja właściciela 20.10.2026, po audycie treści):** treści mają sprzedawać i być spójne. Płatne dokumenty i Subskrypcja w większości publikacji, cała oferta po kolei, zero powtórek, każdy temat w swoim okresie przydatności, seria „AI zawiodło? Decyduje prawnik” co 2 tygodnie, LinkedIn automatycznie — a wszystko „inteligentnie zaproponowane, zaadresowane, zaplanowane i pilnowane na bieżąco i stale”. Tematy proponuje `tools/propozycja.mjs`, pilnuje `tools/kontrola.mjs` (post z twardą uwagą nie wyjdzie), stan pokazuje `tools/zgodnosc.mjs`.
 
+## Wstrzymanie do odwołania (`data/pauza.json`) — sprawdź przed każdym trybem
+
+Właściciel może wstrzymać wszystkie publikacje do odwołania. Stan mówi `data/pauza.json` (`node tools/pauza.mjs` wypisuje go jednym zdaniem). **Gdy `wstrzymane` jest `true`:**
+
+- **Tryb 1:** uruchom jak zwykle (`reakcje.mjs`, `run.mjs --now`); `run.mjs` i `linkedin.mjs` same kończą bez publikacji i bez Buffera. Niczego nie publikuj inną drogą, nie zmieniaj statusów na `planned`. Pierwsze zdanie podsumowania: „Publikacje wstrzymane przez właściciela do odwołania, nic nie wyszło.”
+- **Tryby 2 i 3:** **nie twórz żadnych nowych postów** (ani `planned`, ani `vetoed`) w `queue/` i `linkedin/`, nie renderuj, nie rób podglądów. Zrób tylko raport tygodnia (krok 9 trybu 2), gdy są posty z ostatnich 7 dni, i napisz w podsumowaniu, że planu nie ma, bo publikacje są wstrzymane.
+- Pliku `data/pauza.json` nie zmieniasz i nie usuwasz. Wznawia wyłącznie właściciel: zmiana `wstrzymane` na `false` przez PR, potem „Wznów” w panelu KMZ przy postach, które mają wyjść (przeterminowane daty trzeba przesunąć). „Wznów” przy pojedynczym poście w czasie wstrzymania zmienia tylko jego status; post nie wyjdzie, dopóki trwa wstrzymanie.
+- Zasada „brak reakcji = publikacja” w czasie wstrzymania nie działa.
+
+Skąd to jest: 14–15.12.2026 właściciel wstrzymał publikacje, ale zmieniono tylko statusy ówczesnych postów; piątkowy plan 25.12 ułożył nowe i 28.12 dwa posty wyszły wbrew zakazowi. Od 28.12.2026 zakaz jest przełącznikiem, a nie stanem pojedynczych postów.
+
 ## Środowisko
 
 - `IG_ACCESS_TOKEN` — zmienna środowiskowa (token użytkownika systemowego Meta, nie wygasa). Nie wypisuj go nigdzie.

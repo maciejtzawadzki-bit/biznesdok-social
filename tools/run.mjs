@@ -20,6 +20,7 @@ import { ocenPost } from "./kontrola.mjs";
 import { publikujLinkedIn } from "./linkedin.mjs";
 import { wczytajOferte, wczytajPosty, wczytajSerieAI } from "./tematy.mjs";
 import { raportKrotki, raportZgodnosci } from "./zgodnosc.mjs";
+import { pauza, zdaniePauzy } from "./pauza.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const QUEUE = path.join(ROOT, "queue");
@@ -111,6 +112,14 @@ async function save(item) {
 // nie wykona zmiany i jej nie potwierdzi (tools/reakcje.mjs --potwierdz).
 const waiting = new Set((await odbierzReakcje({ dryRun })).map((r) => r.post_id));
 for (const id of waiting) console.log(`Czeka na zmianę z panelu KMZ, nie publikuję: ${id}`);
+
+// Wstrzymanie do odwołania (data/pauza.json): po reakcjach z panelu koniec przebiegu, bez publikacji, bez Buffera
+// i bez oznaczania zaległych jako pominięte. Także przy --only: zakaz właściciela nie ma wyjątków.
+const wstrzymane = pauza(ROOT);
+if (wstrzymane) {
+  console.log(zdaniePauzy(wstrzymane));
+  process.exit(0);
+}
 
 const now = warsawNow();
 const { due, skipped } = select(await loadQueue(), now, waiting);

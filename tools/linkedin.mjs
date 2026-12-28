@@ -17,6 +17,7 @@ import { existsSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
 import path from "node:path";
 import { ocenPost } from "./kontrola.mjs";
+import { pauza, zdaniePauzy } from "./pauza.mjs";
 import { dniMiedzy, dzisWarszawa, ROOT, wczytajOferte, wczytajPosty, wczytajSerieAI } from "./tematy.mjs";
 
 const KATALOG = path.join(ROOT, "linkedin");
@@ -254,6 +255,12 @@ export async function sprawdzPrzekazane({ dryRun = false } = {}) {
 
 /** Publikacja zaległych i dzisiejszych postów LinkedIn. Zwraca listę wyników (do podsumowania trybu 1). */
 export async function publikujLinkedIn({ dryRun = false, teraz = false, czekajace = new Set() } = {}) {
+  // Wstrzymanie do odwołania (data/pauza.json): nic nie trafia do Buffera, także przy wywołaniu tego skryptu wprost.
+  const wstrzymane = pauza();
+  if (wstrzymane) {
+    console.log(`LinkedIn: ${zdaniePauzy(wstrzymane)}`);
+    return [];
+  }
   if (!process.env.BUFFER_API_KEY) {
     console.log("LinkedIn: brak BUFFER_API_KEY — posty LinkedIn czekają w kolejce (właściciel łączy Buffer raz, instrukcja w CLAUDE.md).");
     return [];
