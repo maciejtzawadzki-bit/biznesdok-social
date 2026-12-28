@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-28T07:46:20.241Z",
+  "zaktualizowano": "2026-12-28T20:14:17.930Z",
   "posty": [
     {
       "id": "2026-12-21-uchwala-o-powolaniu-czlonka-zarzadu",
@@ -44,10 +44,7 @@
       "link": "https://biznesdok.pl/poradniki/zatrudnienie-pracownika-na-umowe-o-prace",
       "obrazy": [],
       "permalink": null,
-      "uwagi": [
-        "BLOKUJE: powtórka tematu (21 dni): 2027-01-05",
-        "BLOKUJE: to samo hasło na grafice co 2027-01-05-poradnik-zatrudnienie-pytania"
-      ]
+      "uwagi": []
     },
     {
       "id": "linkedin-2026-12-22-protokol-nzw-zgoda-na-zbycie-udzialow",
@@ -62,10 +59,7 @@
       "link": "https://biznesdok.pl/dokument/protokol-nzw-zgoda-na-zbycie-udzialow",
       "obrazy": [],
       "permalink": null,
-      "uwagi": [
-        "BLOKUJE: powtórka tematu (LinkedIn: ten sam temat 120 dni, tematy powiązane 28 dni): 2026-12-31",
-        "BLOKUJE: to samo hasło na grafice co 2026-12-31-protokol-nzw-zgoda-na-zbycie-udzialow"
-      ]
+      "uwagi": []
     },
     {
       "id": "2026-12-22-story-protokol-nzw-zgoda-na-zbycie-udzialow",
@@ -127,9 +121,7 @@
       "link": "https://biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia",
       "obrazy": [],
       "permalink": null,
-      "uwagi": [
-        "BLOKUJE: powtórka tematu (21 dni): 2026-12-31"
-      ]
+      "uwagi": []
     },
     {
       "id": "2026-12-24-umowa-o-prace-na-czas-okreslony",
@@ -178,9 +170,7 @@
       "link": "https://biznesdok.pl/dokument/protokol-nzw-wynagrodzenie-czlonka-zarzadu",
       "obrazy": [],
       "permalink": null,
-      "uwagi": [
-        "BLOKUJE: powtórka tematu (21 dni): 2027-01-05"
-      ]
+      "uwagi": []
     },
     {
       "id": "2026-12-25-seria-ai-odsetki-jedna-stawka",
@@ -249,7 +239,7 @@
       "time": "08:30",
       "type": "carousel",
       "rubric": "poradnik + dokumenty",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Zanim wyślesz wezwanie do zapłaty, uporządkuj dowody i terminy. W karuzeli: co zebrać, jak wygląda przedawnienie roszczeń z działalności gospodarczej i jak dorę",
       "podpis": "Zanim wyślesz wezwanie do zapłaty, uporządkuj dowody i terminy. W karuzeli: co zebrać, jak wygląda przedawnienie roszczeń z działalności gospodarczej i jak doręczyć wezwanie, żeby dało się to udowodnić.\n\nWezwanie z listą faktur przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nPełny poradnik: link w bio → Poradniki.\n\n#faktura #należności #wezwaniedozapłaty #przedsiębiorca #firma #biznesdok",
       "link": "https://biznesdok.pl/poradniki/jak-odzyskac-pieniadze-za-fakture-wezwanie-do-zaplaty",
@@ -270,7 +260,7 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria produktowa — dokument spółki",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Oświadczenie zarządu o wniesieniu wkładów na podwyższony kapitał przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Oświadczenie zarządu o wniesieniu wkładów na podwyższony kapitał przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nTo oświadczenie członków zarządu, że wkłady pieniężne na podwyższony kapitał zostały w całości wniesione. Przyda się przy zgłoszeniu podwyższenia kapitału do Krajowego Rejestru Sądowego (KRS).\n\nJak to działa:\n• dane spółki pobierasz po NIP,\n• dane do oświadczenia wpisujesz w kreatorze,\n• resztę przygotowuje BiznesDOK.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/oswiadczenie-zarzadu-o-wniesieniu-kapitalu-zakladowego?utm_source=linkedin&utm_medium=social&utm_campaign=oswiadczenie-zarzadu-o-wniesieniu-kapitalu-zakladowego\n\n#spółkazoo #zarząd #KRS #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/oswiadczenie-zarzadu-o-wniesieniu-kapitalu-zakladowego",
@@ -287,7 +277,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Ostateczne wezwanie do zapłaty przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nNależności\nOstateczne wezwanie do zapłaty przygotujesz w BiznesDOK.\nKilka faktur w jednym wezwaniu — kwoty sumują się automatycznie.\nbiznesdok.pl/ostateczne-wezwanie-do-zaplaty\nLink: https://biznesdok.pl/ostateczne-wezwanie-do-zaplaty",
       "link": "https://biznesdok.pl/ostateczne-wezwanie-do-zaplaty",
@@ -304,7 +294,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Wypowiedzenie zmieniające warunki pracy lub płacy, czyli pismo, w którym proponujesz pracownikowi nowe warunki, przygotujesz w BiznesDOK na wzorze przygotowanym",
       "podpis": "Wypowiedzenie zmieniające warunki pracy lub płacy, czyli pismo, w którym proponujesz pracownikowi nowe warunki, przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nW piśmie dotychczasowe i proponowane warunki pracy lub płacy są w czytelnym zestawieniu. Daty, okres wypowiedzenia i przyczynę podajesz sam — BiznesDOK umieszcza je w dokumencie, ale ich nie wylicza. W dokumencie jest też termin odmowy przyjęcia nowych warunków i data rozwiązania umowy w razie odmowy.\n\nLink w bio → Dokumenty.\n\n#wypowiedzeniezmieniające #wynagrodzenie #pracodawca #kadry #prawopracy #biznesdok",
       "link": "https://biznesdok.pl/dokument/wypowiedzenie-zmieniajace-warunki-pracy-lub-placy",
@@ -321,7 +311,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Zlecenie dla wykonawcy: umowę przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nZlecenia\nZlecenie dla wykonawcy: umowę przygotujesz w BiznesDOK.\nStawka godzinowa lub miesięczna i okres wypowiedzenia — w brzmieniu przygotowanym przez prawnika.\nbiznesdok.pl/dokument/umowa-zlecenia\nLink: https://biznesdok.pl/dokument/umowa-zlecenia",
       "link": "https://biznesdok.pl/dokument/umowa-zlecenia",
@@ -338,7 +328,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Aneks do umowy o pracę przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Aneks do umowy o pracę przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nW aneksie wpisujesz nowy wymiar etatu i wynagrodzenie od wskazanego dnia. BiznesDOK dobiera właściwy rodzaj zmienianej umowy: na czas nieokreślony, określony albo na okres próbny, a nowe wynagrodzenie zapisuje cyframi i słownie. Dane pracodawcy pobierane są po NIP.\n\nLink w bio → Dokumenty.\n\n#aneks #umowaopracę #wynagrodzenie #pracodawca #kadry #biznesdok",
       "link": "https://biznesdok.pl/dokument/aneks-do-umowy",
@@ -355,7 +345,7 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "seria produktowa — dokument spółki",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Protokół nadzwyczajnego zgromadzenia wspólników (NZW) ze zgodą na zbycie udziałów przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Protokół nadzwyczajnego zgromadzenia wspólników (NZW) ze zgodą na zbycie udziałów przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nPrzyda się, gdy wspólnicy spółki z o.o. wyrażają zgodę na zbycie udziałów. Dokument zawiera uchwałę o zgodzie, a gdy trzeba — także ze zrzeczeniem się prawa pierwszeństwa.\n\nJak to działa:\n• dane spółki pobierasz po NIP,\n• dane wspólników i udziałów wpisujesz raz w kreatorze,\n• łączną wartość udziałów i liczbę ważnych głosów BiznesDOK liczy sam.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/dokument/protokol-nzw-zgoda-na-zbycie-udzialow?utm_source=linkedin&utm_medium=social&utm_campaign=protokol-nzw-zgoda-na-zbycie-udzialow\n\n#spółkazoo #wspólnicy #udziały #zgromadzeniewspólników #biznesdok",
       "link": "https://biznesdok.pl/dokument/protokol-nzw-zgoda-na-zbycie-udzialow",
@@ -372,7 +362,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Wypowiedzenie umowy zlecenia przez firmę przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nZlecenia\nWypowiedzenie umowy zlecenia przez firmę przygotujesz w BiznesDOK.\nOkres wypowiedzenia jak w umowie: tygodniowy, dwutygodniowy, miesięczny albo trzymiesięczny.\nbiznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia\nLink: https://biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia",
       "link": "https://biznesdok.pl/dokument/wypowiedzenie-umowy-zlecenia",
@@ -389,7 +379,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "Subskrypcja",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Dokumenty przygotowane przez prawników. Dopasowane technologią.",
       "podpis": "Dokumenty przygotowane przez prawników. Dopasowane technologią.\n\nZ Subskrypcją masz wszystkie płatne dokumenty BiznesDOK w PDF i Word, bez limitu dokumentów, na potrzeby Twojej firmy. Rezygnujesz w każdej chwili — dostęp masz do końca opłaconego miesiąca, a przygotowane dokumenty zostają w „Moje dokumenty” także po rezygnacji.\n\nTo ten sam kreator i ta sama treść przygotowana przez prawników co przy zakupie pojedynczego dokumentu.\n\nLink w bio → Dokumenty.\n\n#subskrypcja #dokumentydlafirm #przedsiębiorca #firma #nowyrok #biznesdok",
       "link": "https://biznesdok.pl/subskrypcja",
@@ -406,7 +396,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "bezpłatny dokument w sezonie",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Świadectwo pracy: bezpłatnie i bez konta w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nDokument bezpłatny\nŚwiadectwo pracy: bezpłatnie i bez konta w BiznesDOK.\nWszystkie punkty w wymaganej kolejności, wypełnione albo oznaczone „nie dotyczy”.\nbiznesdok.pl/dokument/swiadectwo-pracy\nLink: https://biznesdok.pl/dokument/swiadectwo-pracy",
       "link": "https://biznesdok.pl/dokument/swiadectwo-pracy",
@@ -423,7 +413,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Umowę o współpracy biznesowej przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Umowę o współpracy biznesowej przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nDane obu firm pobierane są po NIP, z komparycją dla spółki albo jednoosobowej działalności. Wynagrodzenie wybierasz jako ryczałt miesięczny albo stawkę godzinową netto — zapisane także słownie. Termin wypowiedzenia i opcjonalny zakaz konkurencji też wybierasz w kreatorze. Pobierasz PDF albo edytowalny Word.\n\nLink w bio → Dokumenty.\n\n#umowab2b #współpraca #przedsiębiorca #firma #kontrakt #biznesdok",
       "link": "https://biznesdok.pl/dokument/umowa-o-wspolpracy-biznesowej",
@@ -440,7 +430,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Zatrudnienie na czas nieokreślony: umowę przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nZatrudnienie\nZatrudnienie na czas nieokreślony: umowę przygotujesz w BiznesDOK.\nZ załącznikiem z zakresem obowiązków i informacją o warunkach zatrudnienia w jednym pliku.\nbiznesdok.pl/dokument/umowa-o-prace-na-czas-nieokreslony\nLink: https://biznesdok.pl/dokument/umowa-o-prace-na-czas-nieokreslony",
       "link": "https://biznesdok.pl/dokument/umowa-o-prace-na-czas-nieokreslony",
@@ -457,7 +447,7 @@
       "time": "08:30",
       "type": "carousel",
       "rubric": "poradnik + dokumenty",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Poradnik o zatrudnieniu pracownika odpowiada też na pytania, które pracodawcy zadają najczęściej. W karuzeli dwa z nich: kiedy podpisać umowę i czy informacja o",
       "podpis": "Poradnik o zatrudnieniu pracownika odpowiada też na pytania, które pracodawcy zadają najczęściej. W karuzeli dwa z nich: kiedy podpisać umowę i czy informacja o warunkach zatrudnienia musi być osobnym dokumentem.\n\nUmowę o pracę razem z informacją o warunkach zatrudnienia przygotujesz w BiznesDOK na wzorach przygotowanych przez prawnika. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nPełny poradnik: link w bio → Poradniki.\n\n#umowaopracę #zatrudnienie #pracodawca #kadry #prawopracy #biznesdok",
       "link": "https://biznesdok.pl/poradniki/zatrudnienie-pracownika-na-umowe-o-prace",
@@ -477,7 +467,7 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Ostateczne wezwanie do zapłaty przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Ostateczne wezwanie do zapłaty przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nPrzyda się na początku roku, gdy porządkujesz należności, a kontrahent nie zapłacił faktur w terminie. Wezwanie jest dla firm z polskim numerem NIP (sprzedaż B2B w Polsce).\n\nJak to działa:\n• podajesz NIP — dane firm uzupełniają się z rejestru,\n• wpisujesz kilka faktur w jednym wezwaniu — kwoty sumują się automatycznie,\n• odsetki za opóźnienie w transakcjach handlowych wyliczają się z terminów zapłaty i stawek ustawowych; kwotę można ręcznie skorygować.\n\nW dokumencie są termin zapłaty, numer rachunku i informacja o dalszych krokach. Pobierasz PDF albo edytowalny Word, a płacisz dopiero po wypełnieniu formularza.\n\nTy podajesz dane. BiznesDOK przygotowuje resztę. Dokumenty przygotowane przez prawników, dopasowane technologią.\n\nhttps://biznesdok.pl/ostateczne-wezwanie-do-zaplaty?utm_source=linkedin&utm_medium=social&utm_campaign=ostateczne-wezwanie-do-zaplaty\n\n#należności #faktura #wezwaniedozapłaty #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/ostateczne-wezwanie-do-zaplaty",
@@ -494,7 +484,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Wynagrodzenie członka zarządu: uchwałę przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nSpółka — zarząd\nWynagrodzenie członka zarządu: uchwałę przygotujesz w BiznesDOK.\nZ wynikiem głosowania; liczbę ważnych głosów BiznesDOK liczy sam.\nbiznesdok.pl/dokument/protokol-nzw-wynagrodzenie-czlonka-zarzadu\nLink: https://biznesdok.pl/dokument/protokol-nzw-wynagrodzenie-czlonka-zarzadu",
       "link": "https://biznesdok.pl/dokument/protokol-nzw-wynagrodzenie-czlonka-zarzadu",
@@ -511,7 +501,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Protokół nadzwyczajnego zgromadzenia wspólników (NZW) z odwołaniem członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Protokół nadzwyczajnego zgromadzenia wspólników (NZW) z odwołaniem członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nWybierasz wariant: samo odwołanie albo odwołanie i powołanie nowego członka zarządu. Porządek obrad i treść uchwały dopasowują się do wariantu, dane spółki pobierane są po NIP, a liczbę ważnych głosów BiznesDOK liczy sam.\n\nLink w bio → Dokumenty.\n\n#spółkazoo #zarząd #zgromadzeniewspólników #uchwała #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/protokol-nadzwyczajnego-zgromadzenia-wspolnikow",
@@ -528,7 +518,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Rezygnację członka zarządu z funkcji przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nSpółka — zarząd\nRezygnację członka zarządu z funkcji przygotujesz w BiznesDOK.\nPismo z określoną datą, do doręczenia spółce.\nbiznesdok.pl/dokument/rezygnacja-czlonka-zarzadu\nLink: https://biznesdok.pl/dokument/rezygnacja-czlonka-zarzadu",
       "link": "https://biznesdok.pl/dokument/rezygnacja-czlonka-zarzadu",
@@ -545,7 +535,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Uchwałę o odwołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.",
       "podpis": "Uchwałę o odwołaniu członka zarządu przygotujesz w BiznesDOK na wzorze przygotowanym przez prawnika.\n\nW uchwale jest dzień odwołania i wynik głosowania, a liczbę ważnych głosów BiznesDOK liczy sam. Opcjonalnie dodajesz przyczynę odwołania i zastrzeżenie o umowie ze spółką — z poprawną numeracją punktów. Dane spółki pobierane są po NIP.\n\nLink w bio → Dokumenty.\n\n#spółkazoo #zarząd #uchwała #wspólnicy #przedsiębiorca #biznesdok",
       "link": "https://biznesdok.pl/dokument/uchwala-o-odwolaniu-czlonka-zarzadu",
@@ -562,7 +552,7 @@
       "time": "09:00",
       "type": "linkedin",
       "rubric": "poradnik spółkowy",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "BiznesDOK publikuje poradnik o zatrudnieniu pracownika na umowę o pracę — z kolejnością obowiązków, terminami i dokumentami.",
       "podpis": "BiznesDOK publikuje poradnik o zatrudnieniu pracownika na umowę o pracę — z kolejnością obowiązków, terminami i dokumentami.\n\nPrzed pierwszym dniem pracy: wybór rodzaju umowy, badania wstępne, szkolenie wstępne BHP i umowa na piśmie, najpóźniej przed dopuszczeniem pracownika do pracy. W ciągu 7 dni: informacja o warunkach zatrudnienia, zgłoszenie do ubezpieczeń w Zakładzie Ubezpieczeń Społecznych (ZUS) i akta osobowe.\n\nW umowach o pracę BiznesDOK informacja o warunkach zatrudnienia jest załącznikiem do umowy, więc przekazujesz ją od razu przy podpisaniu. To poradnik ogólny, nie ocena konkretnej sprawy.\n\nhttps://biznesdok.pl/poradniki/zatrudnienie-pracownika-na-umowe-o-prace?utm_source=linkedin&utm_medium=social&utm_campaign=poradnik-zatrudnienie-pracownika\n\n#zatrudnienie #umowaopracę #pracodawca #kadry #biznesdok",
       "link": "https://biznesdok.pl/poradniki/zatrudnienie-pracownika-na-umowe-o-prace",
@@ -579,7 +569,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "płatny dokument",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Uchwałę zarządu o przyjęciu regulaminu przygotujesz w BiznesDOK.",
       "podpis": "Relacja (bez opisu), na grafice:\nSpółka — zarząd\nUchwałę zarządu o przyjęciu regulaminu przygotujesz w BiznesDOK.\nZ dniem, od którego regulamin obowiązuje. Od 1 do 5 członków zarządu.\nbiznesdok.pl/dokument/protokol-z-posiedzenia-zarzadu\nLink: https://biznesdok.pl/dokument/protokol-z-posiedzenia-zarzadu",
       "link": "https://biznesdok.pl/dokument/protokol-z-posiedzenia-zarzadu",
@@ -596,7 +586,7 @@
       "time": "08:30",
       "type": "feed",
       "rubric": "bezpłatne narzędzie",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Kalkulator urlopu wypoczynkowego w BiznesDOK jest bezpłatny.",
       "podpis": "Kalkulator urlopu wypoczynkowego w BiznesDOK jest bezpłatny.\n\nKalkulator urlopu BiznesDOK pokazuje, czy pracownikowi przysługuje 20 czy 26 dni — z uwzględnieniem stażu pracy, szkoły wliczanej do stażu i niepełnego etatu. Przyda się na początku roku, gdy ustalasz nowy wymiar urlopu. Korzystasz bezpłatnie, bez konta i bez e-maila.\n\nLink w bio → Narzędzia.\n\n#urlop #kalkulator #pracodawca #kadry #prawopracy #biznesdok",
       "link": "https://biznesdok.pl/kalkulator-urlopu",
@@ -613,7 +603,7 @@
       "time": "12:30",
       "type": "story",
       "rubric": "bezpłatne narzędzie",
-      "status": "planned",
+      "status": "vetoed",
       "naglowek": "Akta pracownika przechowujesz 10 albo 50 lat — zależy od daty zatrudnienia.",
       "podpis": "Relacja (bez opisu), na grafice:\nNarzędzie BiznesDOK\nAkta pracownika przechowujesz 10 albo 50 lat — zależy od daty zatrudnienia.\nLiczy się też, czy pracodawca złożył do Zakładu Ubezpieczeń Społecznych raport informacyjny ZUS RIA. Bezpłatnie, bez konta.\nbiznesdok.pl/okres-przechowywania-dokumentacji-pracowniczej\nLink: https://biznesdok.pl/okres-przechowywania-dokumentacji-pracowniczej",
       "link": "https://biznesdok.pl/okres-przechowywania-dokumentacji-pracowniczej",
