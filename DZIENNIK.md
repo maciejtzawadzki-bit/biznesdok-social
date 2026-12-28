@@ -166,3 +166,4 @@ Wynik: **sukces** — pełna ścieżka (render → push media na `main` → obra
 - 2026-12-15 08:45 · LinkedIn · 2026-12-15-oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu · przekazany do Buffer na 2026-12-15T08:00:00.000Z
 - 2026-12-16 08:44 · LinkedIn opublikowany · 2026-12-15-oswiadczenie-zarzadu-o-adresach-czlonkow-zarzadu · https://www.linkedin.com/feed/update/urn:li:share:7538513351010689025
 - 2026-12-28 08:44 · feed · 2026-12-28-wypowiedzenie-umowy-o-prace-przez-pracodawce · https://www.instagram.com/p/Dhe_u54FQQt/
+- 2026-12-28 08:44 · story · 2026-12-28-story-umowa-o-prace-na-czas-okreslony · https://www.instagram.com/stories/biznesdok.pl/4061964336452420503
