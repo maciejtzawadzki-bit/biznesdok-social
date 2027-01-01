@@ -152,3 +152,12 @@ Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
 - Wniosek na kolejny tydzień: plan na 28.12–08.01 wraca do rytmu — w sezonie końca i początku roku płatne dokumenty zatrudnienia, wezwanie do zapłaty, dwie karuzele z poradników (29.12 dowody i doręczenie wezwania, 05.01 pytania o zatrudnienie), Subskrypcja 01.01, bezpłatne narzędzia w piątek 08.01.
 ### Zgodność treści (2026-12-25)
 Kontrola treści: 0 zablokowanych, 0 powtórek, 1 uwag do proporcji.
+
+## 2027-01-01 (tydzień 26.12–01.01)
+
+- Obserwujący: 7 (media: 74)
+- Opublikowano: 1 post w feedzie (wypowiedzenie umowy o pracę przez pracodawcę, 28.12) i 1 relacja (umowa o pracę na czas określony, 28.12) — oba wyszły wbrew wstrzymaniu z 14–15.12 (patrz CLAUDE.md, przełącznik `data/pauza.json`). Zasięg feedu: 3; polubienie 1, zapisy, udostępnienia i komentarze 0.
+- Najlepszy post: wypowiedzenie umowy o pracę przez pracodawcę (zasięg 3).
+- Wniosek na kolejny tydzień: publikacje są wstrzymane przez właściciela do odwołania (`data/pauza.json`), więc planu na 04–17.01 nie ułożono; plan wraca po wznowieniu przez właściciela.
+### Zgodność treści (2027-01-01)
+Kontrola treści: 0 zablokowanych, 0 powtórek, 3 uwag do proporcji.
